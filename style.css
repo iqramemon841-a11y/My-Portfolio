@@ -1523,3 +1523,21 @@ iframe {
 .row {
     max-width: 100%;
 }
+
+
+
+.project-filter-heading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: left;
+  margin: 20px 0 15px;
+}
+
+.project-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0 0 35px;
+}
